@@ -83,7 +83,7 @@ function ShowreelPlayer({ src, poster }) {
         muted
         loop
         playsInline
-        preload="metadata"
+        preload="auto"
         onClick={toggle}
         onPlay={() => {
           setPlaying(true)
