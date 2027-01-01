@@ -13,7 +13,7 @@ function ShowreelPlayer({ src, poster }) {
   const vid = useRef(null)
   const [playing, setPlaying] = useState(false)
   const [started, setStarted] = useState(false)
-  const [muted, setMuted] = useState(false)
+  const [muted, setMuted] = useState(true)
   const [time, setTime] = useState(0)
   const [dur, setDur] = useState(0)
   const [fs, setFs] = useState(false)
@@ -79,6 +79,9 @@ function ShowreelPlayer({ src, poster }) {
         ref={vid}
         src={src}
         poster={poster}
+        autoPlay
+        muted
+        loop
         playsInline
         preload="metadata"
         onClick={toggle}
